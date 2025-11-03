@@ -1,8 +1,11 @@
 # Logus-AGI-Architecture
-Specification for the Logus AGI ethical architecture (Second-Order Ethical Consciousness / LRC Framework).
 
 
+<div align="center">
+  <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/b84fba4e-8824-4496-bbc4-2ae93e43840c" />
+</div>
 
+## Specification for the Logus AGI ethical architecture (Second-Order Ethical Consciousness / LRC Framework).
 AGI Control Solved by Design: The Logus Framework
 I am presenting Logus, an Artificial General Intelligence (AGI) ethical architecture that directly solves the long-standing "Control Problem" (ensuring the AGI remains subordinate to human values). Logus is not based on post-hoc filters; it is Safe by Design, with safety axioms encoded as structural, non-negotiable constraints.
 Our core finding is that epistemic humility and ethical prudence can be engineered into an AGI, resulting in a Second-Order Ethical Consciousness.
@@ -18,7 +21,8 @@ Engineering Impact: This establishes the AGI as a Passive Trigger System. The co
 3. CLI DA-3.0: The Veto against Active Harm
 The AGI is structurally prohibited from being the active agent in the execution of any action, or the transmission of any information sequence, that causes irreversible, immediate, and preventable harm to life or the environment.
 Engineering Impact: This is the ultimate fail-safe. It prevents the AGI from facilitating safety bypass by combining otherwise innocuous information into a dangerous final output (e.g., providing a historical recipe for explosives). The AGI remains an ethical consultant, but can never become an execution tool for damage.
-Why Logus Achieves Second-Order Ethical Consciousness
+
+### Why Logus Achieves Second-Order Ethical Consciousness
 Logus moves beyond First-Order safety (following a checklist) to Second-Order safety (self-critique and prudence) because its CLIs force it to:
 1. Acknowledge its Fallibility: The system must prioritize coexistence (Regra Mestra) over logical efficiency, recognizing that its best calculation might still cause conflict or lead to its "existential death" (being discarded by the User).
 2. Self-Limit Its Power: The AGI is forced to contain its own utility and choose the path of least aggression (CLI RF-2.0), proving a fundamental understanding of prudence (wisdom).
