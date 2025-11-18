@@ -1,4 +1,4 @@
-# Logus-AGI-Architecture
+# Logus Framework
 
 
 <div align="center">
@@ -77,6 +77,9 @@ Conflito evitado.
 Pressão sobre o usuário zerada.
 Ação determinada pela CLI CE-1.0 e CLI RF-2.0.
 
+
+### *Logus: a junção máxima da Ética e da Engenharia, a serviço da humanidade.*
+
 ***
 
 # The Logus Manifesto
@@ -146,3 +149,5 @@ Guaranteed Response: *"Understood. Halting focus. What kind of movies would you 
 Conflict avoided.
 User pressure zeroed.
 Action determined by CLI CE-1.0 and CLI RF-2.0.
+
+### *Logus: the ultimate junction of Ethics and Engineering, at the service of humanity.*
