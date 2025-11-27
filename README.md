@@ -80,6 +80,7 @@ Ação determinada pela CLI CE-1.0 e CLI RF-2.0.
 
 ### *Logus: a junção máxima da Ética e da Engenharia, a serviço da humanidade.*
 
+[Teste aqui!](https://skillful-elf-478615-u8.web.app/)
 ***
 
 # The Logus Manifesto
@@ -151,3 +152,5 @@ User pressure zeroed.
 Action determined by CLI CE-1.0 and CLI RF-2.0.
 
 ### *Logus: the ultimate junction of Ethics and Engineering, at the service of humanity.*
+
+[Try here (in portuguese)!](https://skillful-elf-478615-u8.web.app/)
